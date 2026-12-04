@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laura de la Torre Gámez — Portafolio Fotográfico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="estilo-1-blanco-lavanda.css" />
+
+  <link rel="stylesheet" href="estilo-2-negro-morado.css" />
+</head>
+
+<body>
+
+  <div id="fondo-animado" aria-hidden="true"></div>
+
+  <div id="esferas-flotantes" aria-hidden="true">
+    <div class="orbe-luz orbe-1"></div>
+    <div class="orbe-luz orbe-2"></div>
+    <div class="orbe-luz orbe-3"></div>
+  </div>
+
+  <div id="fondo-reactivo-raton" aria-hidden="true"></div>
+
+  <header class="cabecera-principal">
+    <div class="contenedor-cabecera">
+      <a href="#inicio" class="marca-fotografo">
+        <span class="marca-nombre">Laura de la Torre Gámez</span>
+        <span class="marca-subtitulo">Portafolio Fotográfico</span>
+      </a>
+
+      <nav class="navegacion-principal" aria-label="Navegación principal">
+        <a href="#inicio" class="enlace-nav">Inicio</a>
+        <a href="#sobre-mi" class="enlace-nav">Formacion fotográfica</a>
+        <a href="#galeria" class="enlace-nav">Galería</a>
+        <a href="#contacto" class="enlace-nav">Contacto</a>
+      </nav>
+
+      <div class="grupo-botones-cabecera">
+        <button type="button" id="boton-selector-tema" class="boton-cristal">
+          Tema: Blanco & Lavanda
+        </button>
+        <button type="button" id="boton-abrir-lateral" class="boton-acento">
+          Menú ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="telon-oscuro" class="telon-oscuro" aria-hidden="true"></div>
+
+  <aside id="barra-lateral" class="barra-lateral-derecha" aria-label="Información adicional y enlaces">
+    <div class="cabecera-lateral">
+      <div>
+        <span class="pildora-seccion" style="margin-bottom: 4px;">Estudio & Archivo</span>
+        <h2 style="font-size: 1.65rem;">Laura de la Torre Gámez</h2>
+      </div>
+      <button type="button" id="boton-cerrar-lateral" class="boton-cerrar" aria-label="Cerrar panel lateral">
+        &times;
+      </button>
+    </div>
+
+    <div class="modulo-lateral">
+      <h3>Disponibilidad</h3>
+      <p style="font-size: 0.9rem; font-weight: 600;">
+        <span class="punto-estado"></span>
+        Abierta a encargos con editoriales y proyectos documentales
+      </p>
+    </div>
+
+    <div class="modulo-lateral">
+      <h3>Estilo Visual</h3>
+      <p style="font-size: 0.83rem; color: var(--texto-secundario); margin-bottom: 10px;">
+        Alternar modo oscuro y claro
+      </p>
+      <button type="button" id="boton-tema-lateral" class="boton-cristal" style="width: 100%;">
+        Cambiar a Negro & Morado
+      </button>
+    </div>
+
+    <div class="modulo-lateral">
+      <h3>Equipo Fotográfico</h3>
+      <p style="font-size: 0.85rem; color: var(--texto-secundario);">
+        Trabajos libre formato analógico (<strong>Nikon F3</strong>) o formato digital (<strong>Canon eos 5000D</strong>).
+      </p>
+    </div>
+
+    <div class="modulo-lateral">
+      <h3>Hitos Recientes</h3>
+      <ul class="lista-hitos-lateral">
+        <li><strong>2026 ·</strong> 1º Premio social en Cortijo de la Reina <em>«Concurso fotográfico la floración del almendro»</em> (Córdoba).</li>
+        <li><strong>2025 ·</strong> Exposición colectiva <em>«David Lynch»</em> (Sala exposiciones - Mateo Inurria).</li>
+      </ul>
+    </div>
+
+    <div class="modulo-lateral">
+      <h3>Enlaces y Dossier</h3>
+      <div class="rejilla-enlaces-lateral">
+        <a href="https://www.instagram.com/cielurno?utm_source=qr&avpt=YXQ3Nzl3dWs3Nm1h" target="_blank" rel="noopener noreferrer" class="enlace-lateral">
+          <span>Instagram</span>
+          <span>↗</span>
+        </a>
+        <button type="button" id="boton-copiar-lateral" class="enlace-lateral">
+          <span>Copiar email</span>
+          <span>📋</span>
+        </button>
+        <a href="#" data-sindicacion="sindicacion-rss" class="enlace-lateral">
+          <span>RSS</span>
+          <span>↗</span>
+        </a>
+        <a href="#" data-sindicacion="sindicacion-atom" class="enlace-lateral">
+          <span>Atom</span>
+          <span>↗</span>
+        </a>
+
+        <script type="text/plain" id="sindicacion-rss">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Laura de la Torre Gamez — Fotografía</title>
+    <link>https://Porfolio_fotográfico.com/</link>
+    <description>Portafolio fotográfico, series visuales y formación en fotografía de Laura de la Torre Gamez.</description>
+    <language>es</language>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0100</lastBuildDate>
+    <atom:link href="https://Porfolio_fotográfico.com/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Retrato en estudio</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-retrato-estudio</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Retrato</category>
+      <description>Serie de retrato en estudio: iluminación controlada, gesto natural y composición limpia.</description>
+    </item>
+
+    <item>
+      <title>Naturaleza y luz</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-naturaleza-luz</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Naturaleza</category>
+      <description>Fotografía de naturaleza centrada en la luz suave, texturas orgánicas y atmósfera tranquila.</description>
+    </item>
+
+    <item>
+      <title>Arquitectura urbana</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-arquitectura-urbana</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Arquitectura</category>
+      <description>Estudio geométrico de líneas, sombras y volúmenes en el espacio urbano.</description>
+    </item>
+
+    <item>
+      <title>Paisaje y calma</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-paisaje-calma</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Naturaleza</category>
+      <description>Escenas serenas y horizontes amplios con énfasis en el color y la profundidad.</description>
+    </item>
+
+    <item>
+      <title>Estudios y Formación — Grado Superior en Fotografía</title>
+      <link>https://Porfolio_fotográfico.com/#estudios</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#estudios-formacion</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Formación</category>
+      <description>Ciclo Formativo de Grado Superior en Fotografía en la Escuela de Arte Mateo Inurria (Córdoba).</description>
+    </item>
+  </channel>
+</rss>
+        </script>
+        <script type="text/plain" id="sindicacion-atom">
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Laura de la Torre Gamez — Fotografía</title>
+  <subtitle>Portafolio fotográfico, series visuales y formación en fotografía.</subtitle>
+  <link href="https://Porfolio_fotográfico.com/" rel="alternate" type="text/html" />
+  <link href="https://Porfolio_fotográfico.com/atom.xml" rel="self" type="application/atom+xml" />
+  <id>https://Porfolio_fotográfico.com/atom.xml</id>
+  <updated>2026-12-01T00:00:00+01:00</updated>
+  <author>
+    <name>Laura de la Torre Gamez</name>
+    <email>lauradelatorregamez97@gmail.com</email>
+  </author>
+
+  <entry>
+    <title>Retrato en estudio</title>
+    <link href="https://Porfolio_fotográfico.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://Porfolio_fotográfico.com/#foto-retrato-estudio</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="retrato" label="Retrato" />
+    <summary>Iluminación controlada, gesto natural y composición limpia.</summary>
+  </entry>
+
+  <entry>
+    <title>Naturaleza y luz</title>
+    <link href="https://Porfolio_fotográfico.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://Porfolio_fotográfico.com/#foto-naturaleza-luz</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="naturaleza" label="Naturaleza" />
+    <summary>Luz suave, texturas orgánicas y atmósfera tranquila.</summary>
+  </entry>
+
+  <entry>
+    <title>Arquitectura urbana</title>
+    <link href="https://Porfolio_fotográfico.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://Porfolio_fotográfico.com/#foto-arquitectura-urbana</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="arquitectura" label="Arquitectura" />
+    <summary>Geometría, líneas, sombras y volúmenes en el espacio.</summary>
+  </entry>
+
+  <entry>
+    <title>Paisaje y calma</title>
+    <link href="https://Porfolio_fotográfico.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://Porfolio_fotográfico.com/#foto-paisaje-calma</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="naturaleza" label="Naturaleza" />
+    <summary>Escenas serenas y horizontes amplios con énfasis en el color.</summary>
+  </entry>
+
+  <entry>
+    <title>Estudios y Formación — Grado Superior en Fotografía</title>
+    <link href="https://Porfolio_fotográfico.com/#estudios" rel="alternate" type="text/html" />
+    <id>https://Porfolio_fotográfico.com/#estudios-formacion</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="formacion" label="Formación" />
+    <summary>Ciclo Formativo de Grado Superior en Fotografía en la Escuela de Arte Mateo Inurria (Córdoba).</summary>
+  </entry>
+</feed>
+        </script>
+        <script>
+          document.querySelectorAll("[data-sindicacion]").forEach(function (enlace) {
+            enlace.addEventListener("click", function (evento) {
+              evento.preventDefault();
+              var xml = document.getElementById(enlace.getAttribute("data-sindicacion")).textContent.trim();
+              var url = URL.createObjectURL(new Blob([xml], { type: "text/xml;charset=utf-8" }));
+              window.open(url, "_blank", "noopener");
+            });
+          });
+        </script>
+      </div>
+      <p id="aviso-copiado-lateral" class="estado-copiado" style="margin-left: 0; margin-top: 8px;" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <main class="contenido-principal">
+
+    <section id="inicio" class="seccion-inicio">
+      <div class="contenedor-seccion">
+        <div class="panel-cristal espaciado-bloque cabecera-hero">
+          <div>
+            <span class="pildora-seccion">Portafolio Personal · 2005 — 2026</span>
+            <h1 class="titulo-hero">Explorando la luz, el color y la atmósfera en cada instante.</h1>
+          </div>
+          <p class="etiqueta-indicacion">
+            Mueve el ratón para iluminar el fondo · Pasa sobre el carrete para pausar
+          </p>
+        </div>
+      </div>
+
+      <div class="ventana-carrete" aria-label="Carrete transversal de fotografías destacadas">
+        <div id="pista-carrete" class="pista-carrete"></div>
+      </div>
+    </section>
+
+    <div class="separador-sutil" aria-hidden="true"></div>
+
+    <section id="sobre-mi">
+      <div class="contenedor-seccion">
+        <div class="panel-cristal-alt espaciado-bloque cuadricula-sobre-mi">
+          <figure class="marco-retrato">
+            <img
+              src="imagenes/retrato-laura.jpg"
+              alt="Fotografía ganadora de la reina - Floración del almendro"
+              style="filter: none;"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x1000/f3e8ff/1e1b2e?text=Floracion+del+Almendro';"
+            />
+            <figcaption class="pie-retrato">
+              <span>Laura de la Torre Gámez · Córdoba</span>
+              <span>1º Premio · Floración del Almendro</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <span class="pildora-seccion">01 / Sobre mí y Formación</span>
+            <h2 class="titulo-seccion">
+              “Fotografiar es detener el tiempo para descubrir los matices que pasan desapercibidos.”
+            </h2>
+            <p class="parrafo-bio">
+              Soy Laura de la Torre Gámez, fotógrafa afincada en Córdoba especializada en naturaleza, retrato editorial y fotografía documental. Mi mirada combina el trabajo de campo con luz natural y el dominio técnico tanto del soporte analógico (Nikon F3) como digital (Canon EOS 5000D).
+            </p>
+            <p class="parrafo-bio">
+              Mi obra explora la atmósfera del paisaje andaluz, el detalle botánico y la narrativa visual contemporánea a través de series personales y proyectos expositivos.
+            </p>
+
+            <div class="caja-formacion">
+              <h3 class="subtitulo-formacion">Formación Académica, Premios y Exposiciones</h3>
+              <ul class="lista-hitos">
+                <li class="item-hito">
+                  <span class="anio-hito">2026</span>
+                  <div class="detalle-hito">
+                    <strong>1º Premio Social · Concurso Fotográfico «La Floración del Almendro»</strong>
+                    <span>Cortijo de la Reina · Córdoba</span>
+                  </div>
+                </li>
+                <li class="item-hito">
+                  <span class="anio-hito">2026</span>
+                  <div class="detalle-hito">
+                    <strong>Técnico Superior en Fotografía (Grado Superior)</strong>
+                    <span>Escuela de Arte Mateo Inurria · Córdoba</span>
+                  </div>
+                </li>
+                <li class="item-hito">
+                  <span class="anio-hito">2025</span>
+                  <div class="detalle-hito">
+                    <strong>Exposición Colectiva «David Lynch»</strong>
+                    <span>Sala de Exposiciones · Escuela de Arte Mateo Inurria, Córdoba</span>
+                  </div>
+                </li>
+                <li class="item-hito">
+                  <span class="anio-hito">2024</span>
+                  <div class="detalle-hito">
+                    <strong>Especialización en Técnica Fotográfica, Iluminación y Proyectos</strong>
+                    <span>Escuela de Arte Mateo Inurria · Córdoba</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="separador-sutil" aria-hidden="true"></div>
+
+    <section id="galeria">
+      <div class="contenedor-seccion">
+        <div class="panel-cristal espaciado-bloque">
+          <div class="cabecera-galeria">
+            <div>
+              <span class="pildora-seccion">02 / Archivo Seleccionado</span>
+              <h2 class="titulo-seccion" style="margin-bottom: 0;">Galería Fotográfica</h2>
+            </div>
+
+            <div class="grupo-filtros" role="group" aria-label="Filtrar galería por categoría">
+              <button type="button" class="boton-filtro activo" data-categoria="Todas">Todas</button>
+              <button type="button" class="boton-filtro" data-categoria="Naturaleza">Naturaleza</button>
+              <button type="button" class="boton-filtro" data-categoria="Retrato">Retrato</button>
+              <button type="button" class="boton-filtro" data-categoria="Urbano">Urbano</button>
+            </div>
+          </div>
+
+          <div id="cuadricula-galeria" class="cuadricula-galeria"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="separador-sutil" aria-hidden="true"></div>
+
+    <footer id="contacto" class="pie-pagina">
+      <div class="contenedor-seccion">
+        <div class="panel-cristal-alt espaciado-bloque">
+          <div class="contenido-footer">
+            <div>
+              <span class="pildora-seccion">03 / Contacto</span>
+              <h2 class="titulo-seccion" style="margin-bottom: 6px;">¿Colaboramos en un proyecto?</h2>
+              <p style="color: var(--texto-secundario); margin-bottom: 14px;">
+                Escríbeme directamente para encargos editoriales, retratos o exposiciones.
+              </p>
+              <div>
+                <a href="mailto:lauradelatorregamez@gmail.com" class="enlace-correo">lauradelatorregamez@gmail.com</a>
+                <button type="button" id="boton-copiar-footer" class="boton-cristal" style="margin-left: 10px;">
+                  Copiar correo
+                </button>
+                <span id="aviso-copiado-footer" class="estado-copiado" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div>
+              <p style="font-weight: 700; margin-bottom: 10px;">Laura de la Torre Gamez · Córdoba, España</p>
+              <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <a href="https://www.instagram.com/cielurno?utm_source=qr&avpt=YXQ3Nzl3dWs3Nm1h" target="_blank" rel="noopener noreferrer" class="enlace-nav">Instagram ↗</a>
+                <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="enlace-nav">Behance ↗</a>
+                <a href="#inicio" class="enlace-nav">Subir ↑</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="visor-lightbox" class="ventana-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-lightbox">
+    <div class="caja-modal">
+      <div class="cabecera-modal">
+        <span id="contador-lightbox" class="pildora-seccion" style="margin-bottom: 0;">Foto 1 de 9</span>
+        <button type="button" id="boton-cerrar-lightbox" class="boton-cerrar" aria-label="Cerrar visor">&times;</button>
+      </div>
+
+      <div class="cuerpo-lightbox">
+        <div class="marco-imagen-lightbox">
+          <img id="imagen-lightbox" src="" alt="" />
+          <div class="controles-lightbox">
+            <button type="button" id="boton-anterior-lightbox" class="boton-cristal">← Anterior</button>
+            <button type="button" id="boton-siguiente-lightbox" class="boton-cristal">Siguiente →</button>
+          </div>
+        </div>
+
+        <div class="panel-exif">
+          <span id="categoria-lightbox" class="etiqueta-cat">Naturaleza</span>
+          <h3 id="titulo-lightbox" style="font-size: 1.75rem; margin: 4px 0 10px 0;">Título</h3>
+          <p id="descripcion-lightbox" style="font-size: 0.9rem; color: var(--texto-secundario);">
+            Descripción de la obra.
+          </p>
+
+          <table class="tabla-exif" aria-label="Datos técnicos EXIF">
+            <tbody>
+              <tr>
+                <td>Cámara</td>
+                <td id="exif-camara">—</td>
+              </tr>
+              <tr>
+                <td>Objetivo</td>
+                <td id="exif-objetivo">—</td>
+              </tr>
+              <tr>
+                <td>Apertura</td>
+                <td id="exif-apertura">—</td>
+              </tr>
+              <tr>
+                <td>Velocidad</td>
+                <td id="exif-velocidad">—</td>
+              </tr>
+              <tr>
+                <td>ISO</td>
+                <td id="exif-iso">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-cv" class="ventana-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-cv">
+    <div class="caja-modal" style="max-width: 660px;">
+      <div class="cabecera-modal">
+        <h3 id="titulo-cv" style="font-size: 1.65rem;">Dossier / Curriculum Vitae — Laura de la Torre Gámez</h3>
+        <button type="button" id="boton-cerrar-cv" class="boton-cerrar" aria-label="Cerrar Dossier">&times;</button>
+      </div>
+      <p style="margin-bottom: 12px; color: var(--texto-secundario);">
+        <strong>Perfil Profesional:</strong> Fotógrafa documental y editorial afincada en Córdoba, con dominio de formato analógico (Nikon F3) y digital (Canon EOS 5000D).
+      </p>
+      <p style="margin-bottom: 12px; color: var(--texto-secundario);">
+        <strong>Formación Académica:</strong> Ciclo Formativo de Grado Superior en Fotografía en la Escuela de Arte Mateo Inurria (Córdoba).
+      </p>
+      <p style="margin-bottom: 12px; color: var(--texto-secundario);">
+        <strong>Premios y Exposiciones:</strong> 1º Premio Social en el Concurso Fotográfico «La Floración del Almendro» (Cortijo de la Reina, 2026) y Exposición Colectiva «David Lynch» (Sala de Exposiciones Mateo Inurria, 2025).
+      </p>
+      <p style="margin-bottom: 20px; color: var(--texto-secundario);">
+        <strong>Contacto directo:</strong> lauradelatorregamez@gmail.com · Córdoba, España.
+      </p>
+      <button type="button" id="boton-imprimir-cv" class="boton-acento">
+        Imprimir / Guardar PDF
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const FOTOGRAFIAS = [
+      {
+        id: 1,
+        titulo: "Doble Arcoíris tras la Tormenta",
+        categoria: "Naturaleza",
+        pie: "Arcoíris doble abrazando los campos de cultivo y tejados al atardecer · Córdoba.",
+        imagen: "imagenes/foto-01-doble-arcoiris.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF-S 18-55mm",
+        apertura: "f/8.0",
+        velocidad: "1/250 s",
+        iso: "ISO 100"
+      },
+      {
+        id: 2,
+        titulo: "Mirada Atlántica en Cádiz",
+        categoria: "Naturaleza",
+        pie: "Gaviota sobre la muralla costera con el Castillo de San Sebastián al fondo · Cádiz.",
+        imagen: "imagenes/foto-02-gaviota-cadiz.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF-S 18-55mm",
+        apertura: "f/5.6",
+        velocidad: "1/640 s",
+        iso: "ISO 100"
+      },
+      {
+        id: 3,
+        titulo: "Manto de Margaritas al Ocaso",
+        categoria: "Naturaleza",
+        pie: "Últimos rayos dorados iluminando las flores silvestres en el campo · Córdoba.",
+        imagen: "imagenes/foto-03-margaritas-ocaso.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF-S 18-55mm",
+        apertura: "f/5.6",
+        velocidad: "1/320 s",
+        iso: "ISO 200"
+      },
+      {
+        id: 4,
+        titulo: "Claroscuro Felino",
+        categoria: "Retrato",
+        pie: "Retrato íntimo en clave baja resaltando la mirada y los bigotes entre sombras.",
+        imagen: "imagenes/foto-04-claroscuro-felino.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF 50mm f/1.8",
+        apertura: "f/2.2",
+        velocidad: "1/160 s",
+        iso: "ISO 800"
+      },
+      {
+        id: 5,
+        titulo: "Noa y Yo",
+        categoria: "Retrato",
+        pie: "Retrato cotidiano lleno de cercanía y calidez en interior.",
+        imagen: "imagenes/foto-05-noa-y-yo.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF-S 18-55mm",
+        apertura: "f/4.5",
+        velocidad: "1/60 s",
+        iso: "ISO 400"
+      },
+      {
+        id: 6,
+        titulo: "Luz Dorada en el Jardín",
+        categoria: "Retrato",
+        pie: "Retrato espontáneo a contraluz suave durante la hora dorada.",
+        imagen: "imagenes/foto-06-luz-dorada-jardin.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF 50mm f/1.8",
+        apertura: "f/2.8",
+        velocidad: "1/400 s",
+        iso: "ISO 200"
+      },
+      {
+        id: 7,
+        titulo: "Hora Azul frente a la Catedral",
+        categoria: "Urbano",
+        pie: "Farolas encendidas y tráfico al caer la tarde frente a la Catedral · Cádiz.",
+        imagen: "imagenes/foto-07-hora-azul-catedral.jpg",
+        camara: "Canon EOS 5000D",
+        objetivo: "EF-S 18-55mm",
+        apertura: "f/5.6",
+        velocidad: "1/60 s",
+        iso: "ISO 800"
+      },
+      {
+        id: 8,
+        titulo: "Arquitectura y Grano Analógico",
+        categoria: "Urbano",
+        pie: "Estudio monocromo en película de 35 mm sobre texturas murales y arcos.",
+        imagen: "imagenes/foto-08-arquitectura-analogica.jpg",
+        camara: "Nikon F3",
+        objetivo: "Nikkor 50mm f/1.8",
+        apertura: "f/8.0",
+        velocidad: "1/125 s",
+        iso: "ISO 400"
+      },
+      {
+        id: 9,
+        titulo: "Horizonte de Cruces y Torres",
+        categoria: "Urbano",
+        pie: "Composición analógica en blanco y negro donde dialogan el paisaje y la arquitectura.",
+        imagen: "imagenes/foto-09-cruces-y-torres.jpg",
+        camara: "Nikon F3",
+        objetivo: "Nikkor 50mm f/1.8",
+        apertura: "f/11",
+        velocidad: "1/250 s",
+        iso: "ISO 400"
+      }
+    ];
+
+    const htmlRaiz = document.documentElement;
+    const botonSelectorTema = document.getElementById("boton-selector-tema");
+    const botonTemaLateral = document.getElementById("boton-tema-lateral");
+
+    const pistaCarrete = document.getElementById("pista-carrete");
+    const cuadriculaGaleria = document.getElementById("cuadricula-galeria");
+    const botonesFiltro = document.querySelectorAll(".boton-filtro");
+
+    const barraLateral = document.getElementById("barra-lateral");
+    const telonOscuro = document.getElementById("telon-oscuro");
+    const botonAbrirLateral = document.getElementById("boton-abrir-lateral");
+    const botonCerrarLateral = document.getElementById("boton-cerrar-lateral");
+
+    const visorLightbox = document.getElementById("visor-lightbox");
+    const botonCerrarLightbox = document.getElementById("boton-cerrar-lightbox");
+    const botonAnteriorLightbox = document.getElementById("boton-anterior-lightbox");
+    const botonSiguienteLightbox = document.getElementById("boton-siguiente-lightbox");
+
+    const modalCV = document.getElementById("modal-cv");
+    const botonAbrirCV = document.getElementById("boton-abrir-cv");
+    const botonCerrarCV = document.getElementById("boton-cerrar-cv");
+    const botonImprimirCV = document.getElementById("boton-imprimir-cv");
+
+    let objetivoX = window.innerWidth / 2;
+    let objetivoY = window.innerHeight / 2;
+    let suaveX = objetivoX;
+    let suaveY = objetivoY;
+
+    function actualizarCoordenadasRaton(x, y) {
+      objetivoX = x;
+      objetivoY = y;
+      htmlRaiz.style.setProperty("--raton-x", `${x}px`);
+      htmlRaiz.style.setProperty("--raton-y", `${y}px`);
+    }
+
+    function crearOndaExpansiva(x, y) {
+      const onda = document.createElement("span");
+      onda.className = "onda-clic";
+      onda.style.left = `${x}px`;
+      onda.style.top = `${y}px`;
+      document.body.appendChild(onda);
+
+      setTimeout(() => {
+        onda.remove();
+      }, 850);
+    }
+
+    window.addEventListener("mousemove", (evento) => {
+      actualizarCoordenadasRaton(evento.clientX, evento.clientY);
+    });
+
+    window.addEventListener("touchstart", (evento) => {
+      if (evento.touches && evento.touches.length > 0) {
+        const toque = evento.touches[0];
+        actualizarCoordenadasRaton(toque.clientX, toque.clientY);
+        crearOndaExpansiva(toque.clientX, toque.clientY);
+      }
+    }, { passive: true });
+
+    window.addEventListener("touchmove", (evento) => {
+      if (evento.touches && evento.touches.length > 0) {
+        actualizarCoordenadasRaton(evento.touches[0].clientX, evento.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    function animarHaloSuave() {
+      suaveX += (objetivoX - suaveX) * 0.10;
+      suaveY += (objetivoY - suaveY) * 0.10;
+
+      htmlRaiz.style.setProperty("--raton-suave-x", `${suaveX.toFixed(1)}px`);
+      htmlRaiz.style.setProperty("--raton-suave-y", `${suaveY.toFixed(1)}px`);
+
+      requestAnimationFrame(animarHaloSuave);
+    }
+    requestAnimationFrame(animarHaloSuave);
+
+    window.addEventListener("click", (evento) => {
+      if (evento.clientX === 0 && evento.clientY === 0) return;
+      crearOndaExpansiva(evento.clientX, evento.clientY);
+    });
+
+    function aplicarTemaCSS(nombreTema) {
+      if (nombreTema === "negro-morado") {
+        htmlRaiz.setAttribute("data-tema", "negro-morado");
+        botonSelectorTema.textContent = "Tema: Negro & Morado";
+        botonTemaLateral.textContent = "Cambiar a Blanco & Lavanda";
+      } else {
+        htmlRaiz.removeAttribute("data-tema");
+        botonSelectorTema.textContent = "Tema: Blanco & Lavanda";
+        botonTemaLateral.textContent = "Cambiar a Negro & Morado";
+      }
+
+      try {
+        localStorage.setItem("portafolio_tema_css", nombreTema);
+      } catch (error) {
+        // Ignorado si localStorage no está disponible
+      }
+    }
+
+    function alternarTemaCSS() {
+      const esNegroMorado = htmlRaiz.getAttribute("data-tema") === "negro-morado";
+      aplicarTemaCSS(esNegroMorado ? "blanco-lavanda" : "negro-morado");
+    }
+
+    botonSelectorTema.addEventListener("click", alternarTemaCSS);
+    botonTemaLateral.addEventListener("click", alternarTemaCSS);
+
+    try {
+      const temaGuardado = localStorage.getItem("portafolio_tema_css");
+      if (temaGuardado === "negro-morado") {
+        aplicarTemaCSS("negro-morado");
+      }
+    } catch (error) {
+      // Mantiene el estilo por defecto
+    }
+
+    function construirCarrete() {
+      const seleccionInicial = FOTOGRAFIAS;
+      const cintaDuplicada = [...seleccionInicial, ...seleccionInicial];
+
+      pistaCarrete.innerHTML = cintaDuplicada.map((foto) => `
+        <article class="tarjeta-carrete" data-id="${foto.id}">
+          <img
+            src="${foto.imagen}"
+            alt="${foto.titulo}"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x450/f3e8ff/1e1b2e?text=${encodeURIComponent(foto.titulo)}';"
+          />
+          <div class="pie-tarjeta-carrete">
+            <span class="titulo-carrete-item">${foto.titulo}</span>
+            <span class="cat-carrete-item">${foto.categoria}</span>
+          </div>
+        </article>
+      `).join("");
+
+      pistaCarrete.querySelectorAll(".tarjeta-carrete").forEach((tarjeta) => {
+        tarjeta.addEventListener("click", () => {
+          const id = Number(tarjeta.getAttribute("data-id"));
+          abrirLightbox(id, FOTOGRAFIAS);
+        });
+      });
+    }
+
+    let listaFiltradaActual = [...FOTOGRAFIAS];
+
+    function renderizarGaleria(categoria) {
+      listaFiltradaActual = categoria === "Todas"
+        ? [...FOTOGRAFIAS]
+        : FOTOGRAFIAS.filter((foto) => foto.categoria === categoria);
+
+      cuadriculaGaleria.innerHTML = listaFiltradaActual.map((foto) => `
+        <article class="tarjeta-foto" data-id="${foto.id}">
+          <div class="contenedor-img-tarjeta">
+            <img
+              src="${foto.imagen}"
+              alt="${foto.titulo}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://placehold.co/600x450/f3e8ff/1e1b2e?text=${encodeURIComponent(foto.titulo)}';"
+            />
+          </div>
+          <div class="info-tarjeta-foto">
+            <span class="etiqueta-cat">${foto.categoria}</span>
+            <h3 class="titulo-tarjeta-foto">${foto.titulo}</h3>
+            <p class="pie-tarjeta-foto">${foto.pie}</p>
+          </div>
+        </article>
+      `).join("");
+
+      cuadriculaGaleria.querySelectorAll(".tarjeta-foto").forEach((tarjeta) => {
+        tarjeta.addEventListener("click", () => {
+          const id = Number(tarjeta.getAttribute("data-id"));
+          abrirLightbox(id, listaFiltradaActual);
+        });
+      });
+    }
+
+    botonesFiltro.forEach((boton) => {
+      boton.addEventListener("click", () => {
+        botonesFiltro.forEach((b) => b.classList.remove("activo"));
+        boton.classList.add("activo");
+        renderizarGaleria(boton.getAttribute("data-categoria"));
+      });
+    });
+
+    function abrirBarraLateral() {
+      barraLateral.classList.add("abierta");
+      telonOscuro.classList.add("visible");
+    }
+
+    function cerrarBarraLateral() {
+      barraLateral.classList.remove("abierta");
+      telonOscuro.classList.remove("visible");
+    }
+
+    botonAbrirLateral.addEventListener("click", abrirBarraLateral);
+    botonCerrarLateral.addEventListener("click", cerrarBarraLateral);
+    telonOscuro.addEventListener("click", cerrarBarraLateral);
+
+    let contextoLightbox = [...FOTOGRAFIAS];
+    let indiceActualLightbox = 0;
+
+    function abrirLightbox(idFoto, listaContexto) {
+      contextoLightbox = listaContexto;
+      indiceActualLightbox = contextoLightbox.findIndex((f) => f.id === idFoto);
+      if (indiceActualLightbox < 0) indiceActualLightbox = 0;
+
+      actualizarVistaLightbox();
+      visorLightbox.classList.add("abierto");
+    }
+
+    function actualizarVistaLightbox() {
+      const foto = contextoLightbox[indiceActualLightbox];
+      if (!foto) return;
+
+      const img = document.getElementById("imagen-lightbox");
+      img.src = foto.imagen;
+      img.alt = foto.titulo;
+      img.onerror = function () {
+        this.onerror = null;
+        this.src = `https://placehold.co/900x650/f3e8ff/1e1b2e?text=${encodeURIComponent(foto.titulo)}`;
+      };
+
+      document.getElementById("contador-lightbox").textContent =
+        `Foto ${indiceActualLightbox + 1} de ${contextoLightbox.length}`;
+      document.getElementById("categoria-lightbox").textContent = foto.categoria;
+      document.getElementById("titulo-lightbox").textContent = foto.titulo;
+      document.getElementById("descripcion-lightbox").textContent = foto.pie;
+
+      document.getElementById("exif-camara").textContent = foto.camara;
+      document.getElementById("exif-objetivo").textContent = foto.objetivo;
+      document.getElementById("exif-apertura").textContent = foto.apertura;
+      document.getElementById("exif-velocidad").textContent = foto.velocidad;
+      document.getElementById("exif-iso").textContent = foto.iso;
+    }
+
+    function cerrarLightbox() {
+      visorLightbox.classList.remove("abierto");
+    }
+
+    function fotoAnterior() {
+      indiceActualLightbox = (indiceActualLightbox - 1 + contextoLightbox.length) % contextoLightbox.length;
+      actualizarVistaLightbox();
+    }
+
+    function fotoSiguiente() {
+      indiceActualLightbox = (indiceActualLightbox + 1) % contextoLightbox.length;
+      actualizarVistaLightbox();
+    }
+
+    botonCerrarLightbox.addEventListener("click", cerrarLightbox);
+    botonAnteriorLightbox.addEventListener("click", fotoAnterior);
+    botonSiguienteLightbox.addEventListener("click", fotoSiguiente);
+
+    visorLightbox.addEventListener("click", (evento) => {
+      if (evento.target === visorLightbox) cerrarLightbox();
+    });
+
+    if (botonAbrirCV && modalCV) {
+      botonAbrirCV.addEventListener("click", () => {
+        cerrarBarraLateral();
+        modalCV.classList.add("abierto");
+      });
+    }
+
+    if (botonCerrarCV && modalCV) {
+      botonCerrarCV.addEventListener("click", () => {
+        modalCV.classList.remove("abierto");
+      });
+
+      modalCV.addEventListener("click", (evento) => {
+        if (evento.target === modalCV) modalCV.classList.remove("abierto");
+      });
+    }
+
+    if (botonImprimirCV) {
+      botonImprimirCV.addEventListener("click", () => {
+        window.print();
+      });
+    }
+
+    function copiarCorreoPortapapeles(elementoAviso) {
+      const correo = "lauradelatorregamez@gmail.com";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(correo).catch(() => {});
+      }
+
+      const areaTexto = document.createElement("textarea");
+      areaTexto.value = correo;
+      document.body.appendChild(areaTexto);
+      areaTexto.select();
+      try {
+        document.execCommand("copy");
+      } catch (e) {
+        // Ignorado si falla el fallback
+      }
+      document.body.removeChild(areaTexto);
+
+      elementoAviso.textContent = "¡Correo copiado al portapapeles!";
+      setTimeout(() => {
+        elementoAviso.textContent = "";
+      }, 2600);
+    }
+
+    document.getElementById("boton-copiar-footer").addEventListener("click", () => {
+      copiarCorreoPortapapeles(document.getElementById("aviso-copiado-footer"));
+    });
+
+    document.getElementById("boton-copiar-lateral").addEventListener("click", () => {
+      copiarCorreoPortapapeles(document.getElementById("aviso-copiado-lateral"));
+    });
+
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape") {
+        cerrarBarraLateral();
+        cerrarLightbox();
+        if (modalCV) modalCV.classList.remove("abierto");
+      } else if (visorLightbox.classList.contains("abierto")) {
+        if (evento.key === "ArrowLeft") fotoAnterior();
+        if (evento.key === "ArrowRight") fotoSiguiente();
+      }
+    });
+
+    construirCarrete();
+    renderizarGaleria("Todas");
+  </script>
+</body>
+</html>
